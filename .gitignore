@@ -1,0 +1,15 @@
+
+# Build folders
+**/bin/
+**/obj/
+
+# Node dependencies
+**/node_modules/
+
+# IDE files
+.vs/
+.vscode/
+
+# Build output
+dist/
+
